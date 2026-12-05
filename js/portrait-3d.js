@@ -413,7 +413,8 @@
     var vw = cRect.width || 1;
     var vh = cRect.height || 1;
     var expectedW = Math.max(1, Math.round(vw * dpr));
-    if (Math.abs(canvas.width - expectedW) > 2) resize();
+    var expectedH = Math.max(1, Math.round(vh * dpr));
+    if (Math.abs(canvas.width - expectedW) > 2 || Math.abs(canvas.height - expectedH) > 2) resize();
 
     var slotRect = slot.getBoundingClientRect();
     var imgBox = getExactImageBox(slotRect);

@@ -479,8 +479,9 @@
     }
   };
 
-  /* ---------- Topbar Scroll State, Scroll-Spy & Accessible Mobile Drawer ---------- */
+  /* ---------- Topbar Scroll State, Scroll Progress, Scroll-Spy & Mobile Drawer ---------- */
   var topbar = document.querySelector('.topbar');
+  var scrollProgress = document.querySelector('[data-scroll-progress]');
   var navToggle = document.querySelector('[data-nav-toggle]');
   var mobileDrawer = document.querySelector('[data-mobile-drawer]');
 
@@ -493,9 +494,26 @@
     if (restoreFocus) navToggle.focus();
   }
 
+  var scrollTicking = false;
+  function updateScrollUI() {
+    scrollTicking = false;
+    var y = window.scrollY || 0;
+    if (topbar) topbar.classList.toggle('is-scrolled', y > 36);
+    if (scrollProgress) {
+      var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      var ratio = maxScroll > 0 ? Math.max(0, Math.min(1, y / maxScroll)) : 0;
+      scrollProgress.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+    }
+  }
+
   window.addEventListener('scroll', function () {
-    if (topbar) topbar.classList.toggle('is-scrolled', window.scrollY > 36);
+    if (!scrollTicking) {
+      scrollTicking = true;
+      requestAnimationFrame(updateScrollUI);
+    }
   }, { passive: true });
+  window.addEventListener('resize', updateScrollUI, { passive: true });
+  updateScrollUI();
 
   if (navToggle && mobileDrawer) {
     navToggle.addEventListener('click', function () {
@@ -1108,5 +1126,17 @@
           }
         });
     });
+  }
+
+  /* ---------- Subtle Specular Card Spotlight (Desktop Hover + Reduced-Motion Safe) ---------- */
+  if (window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+    var SPOTLIGHT_SEL = '.project-card, .skill-card, .cert-card, .stat-card, .edu-card, .contact-form-card';
+    document.addEventListener('pointermove', function (e) {
+      var card = e.target && e.target.closest ? e.target.closest(SPOTLIGHT_SEL) : null;
+      if (!card) return;
+      var rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - rect.left).toFixed(1) + 'px');
+      card.style.setProperty('--my', (e.clientY - rect.top).toFixed(1) + 'px');
+    }, { passive: true });
   }
 })();
