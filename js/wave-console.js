@@ -212,8 +212,8 @@
     help: 'Commands: whoami · stack · projects · certs · education · resume · contact · clear',
     whoami: 'Rushi (Dabhi Rushiraj Jayeshbhai), 1st-year B.Tech CSE (AI & ML) student at Gyanmanjari Innovative University, Bhavnagar. Building full-stack web apps, civic tools, and local AI software.',
     stack: 'Languages: Python, JS, TS, HTML/CSS | Frontend: React 19, Next.js, Vite, Tailwind | Backend & AI: FastAPI, WebSockets, ReAct Agents, Groq Whisper v3 Turbo, SQLite Vector RAG.',
-    projects: '1. K.A.I.R.O.S. (Local Windows Voice Assistant) | 2. Botad Cyber Rakshak AI | 3. JanRaksha ID | 4. KhojSetu | 5. AyurSwift. Open any card above for the full case study.',
-    certs: 'Oracle Agentic AI Certified (Valid 2028) · Deloitte Cyber Security Simulation · AWS Prompt Engineering · IBM AI Fundamentals · Google Cloud LLMs · ChaosCore Hackathon 2026.',
+    projects: '1. K.A.I.R.O.S. (Local Windows Voice Assistant) | 2. Botad Cyber Rakshak AI | 3. JanRaksha ID | 4. KhojSetu | 5. AyurSwift (First Startup: ayurswift.in). Open any card above for the full case study.',
+    certs: 'CodeOrbit Tech Full Stack Virtual Internship + LOR (COT/IND1/57596) · Oracle Agentic AI Certified (Valid 2028) · Deloitte Cyber Security Simulation · AWS Prompt Engineering · IBM AI Fundamentals · Google Cloud LLMs · ChaosCore Hackathon 2026.',
     education: 'B.Tech in Computer Science & Engineering (AI & ML), Gyanmanjari Innovative University, Bhavnagar (Class of 2030).',
     resume: 'Resume PDF available at assets/docs/Rushiraj_Dabhi_Resume.pdf (click Download Resume in the top bar or Hero).',
     contact: 'Email: rushirajdabhi16@gmail.com | GitHub: github.com/rusheditz16-code | LinkedIn: linkedin.com/in/rushiraj-dabhi-a2204242b | IG: @rusheditz16'

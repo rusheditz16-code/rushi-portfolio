@@ -297,14 +297,14 @@
 
     ayurswift: {
       type: 'case-study',
-      kicker: 'Case Study 05 · Local E-Commerce',
+      kicker: 'Case Study 05 · First Startup · E-Commerce',
       title: 'AyurSwift',
-      subtitle: 'Scheduled Ayurvedic & OTC Pharmacy Storefront',
+      subtitle: 'Scheduled Ayurvedic & OTC Pharmacy Startup (ayurswift.in)',
       image: 'assets/projects/ayurswift.webp',
       alt: 'AyurSwift storefront displaying Bhavnagar scheduled delivery slots',
       meta: [
-        { label: 'Status', value: 'Live on Vercel' },
-        { label: 'Role', value: 'Sole Developer' },
+        { label: 'Status', value: 'Live Startup (ayurswift.in)' },
+        { label: 'Role', value: 'Founder & Sole Developer' },
         { label: 'Local Fulfillment', value: '4 Daily Bhavnagar (364001) Slots' },
         { label: 'Core Stack', value: 'Next.js, TypeScript, Tailwind CSS' }
       ],
@@ -350,13 +350,36 @@
         'Next steps: real-time inventory backend, order tracking portal, and prescription upload verification.'
       ],
       links: [
-        { label: 'Open Live Demo ↗', href: 'https://ayurswift.vercel.app', primary: true },
+        { label: 'Visit ayurswift.in ↗', href: 'https://ayurswift.in', primary: true },
         { label: 'GitHub Repository ↗', href: 'https://github.com/rusheditz16-code/AyurSwift', primary: false }
       ]
     }
   };
 
   var CERTS = {
+    codeorbit: {
+      type: 'cert',
+      kicker: 'Virtual Internship & LOR',
+      title: 'Full Stack Development Virtual Internship (CodeOrbit Tech)',
+      image: 'assets/certs/codeorbit-internship-cert.jpg',
+      meta: [
+        { label: 'Issuer', value: 'CodeOrbit Tech (codeorbittech.in)' },
+        { label: 'Duration', value: 'Nov 8, 2026 to Dec 7, 2026 (1 Month)' },
+        { label: 'Certificate ID', value: 'COT/IND1/57596' },
+        { label: 'Recognition', value: 'Certificate + Letter of Recommendation' }
+      ],
+      summary: 'Successfully completed a 1-month assignment-driven Virtual Internship in Full Stack Development at CodeOrbit Tech, earning both a Certificate of Completion and a signed Letter of Recommendation from the Founder & CEO.',
+      highlights: [
+        'Completed all assigned Full Stack Development learning modules and practical project work.',
+        'Awarded a signed Letter of Recommendation recognizing analytical skills, adaptability, and productivity.',
+        'Independently verifiable via CodeOrbit Tech using Certificate ID COT/IND1/57596 (Issued 09/12/2026).'
+      ],
+      links: [
+        { label: 'Verify Certificate ↗', href: 'https://codeorbittech.in/verify-certificate', primary: true },
+        { label: 'Open Certificate ↗', href: 'assets/certs/codeorbit-internship-cert.jpg', primary: false },
+        { label: 'Open LOR ↗', href: 'assets/certs/codeorbit-lor.jpg', primary: false }
+      ]
+    },
     oracle: {
       type: 'cert',
       kicker: 'Certification',
