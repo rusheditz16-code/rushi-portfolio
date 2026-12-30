@@ -297,60 +297,60 @@
 
     ayurswift: {
       type: 'case-study',
-      kicker: 'Case Study 05 · First Startup · E-Commerce',
+      kicker: 'Case Study 01 · Flagship Startup · AI E-Commerce PWA',
       title: 'AyurSwift',
-      subtitle: 'Scheduled Ayurvedic & OTC Pharmacy Startup (ayurswift.in)',
+      subtitle: 'AI-Powered Ayurvedic & OTC Wellness Platform (ayurswift.in)',
       image: 'assets/projects/ayurswift.webp',
-      alt: 'AyurSwift storefront displaying Bhavnagar scheduled delivery slots',
+      alt: 'AyurSwift AI-powered Ayurvedic and OTC e-commerce platform',
       meta: [
         { label: 'Status', value: 'Live Startup (ayurswift.in)' },
         { label: 'Role', value: 'Founder & Sole Developer' },
-        { label: 'Local Fulfillment', value: '4 Daily Bhavnagar (364001) Slots' },
-        { label: 'Core Stack', value: 'Next.js, TypeScript, Tailwind CSS' }
+        { label: 'AI Feature', value: 'Ask Ayur AI (Voice, Text & Bottle Scan)' },
+        { label: 'Catalog & Reach', value: '92+ Remedies · 8 Bhavnagar Zones + All India' }
       ],
-      overview: 'AyurSwift is a mobile-first Ayurvedic and everyday OTC storefront tailored around predictable local delivery slots in Bhavnagar (PIN 364001) alongside tracked 2-4 day All-India courier dispatch.',
-      problem: 'Local pharmacy shoppers often face unclear delivery windows or cluttered e-commerce checkouts when they just want routine Ayurvedic products or a quick family medicine list fulfilled on a known schedule.',
-      solution: 'Built a fast storefront organized around four clear daily Bhavnagar slots (9-10 AM, 10-11 AM, 6-7 PM, 7-8 PM), brand and category filtering, pre-confirmation stock visibility, WhatsApp list ordering, and direct UPI checkout.',
-      role: 'Built the full Next.js + TypeScript storefront UI, category/brand filters, Bhavnagar slot selector, WhatsApp order helper, UPI checkout flow, and Vercel deployment.',
+      overview: 'AyurSwift ("Tradition Meets Speed") is an installable Progressive Web App (PWA) and AI-powered hyperlocal Ayurvedic & OTC e-commerce platform serving Bhavnagar City and All India with 100% authentic sealed packs and live MRP savings.',
+      problem: 'Local pharmacy shoppers often face unclear delivery windows, missing ingredient/dosage transparency, and friction-heavy checkouts when ordering routine Ayurvedic remedies or family medicine lists.',
+      solution: 'Built a fast, mobile-first PWA combining Ask Ayur AI (multimodal AI Pharmacist supporting voice search, symptom queries, and bottle photo scanning), 92+ remedies across 17 health categories & 12+ brands, interactive Zoom Label product modals, 8-zone Bhavnagar slot delivery + All-India DTDC/Speed Post courier, Quick Buy Express 1-tap reorder, live order tracking with push notifications, and WhatsApp commerce.',
+      role: 'Founded and engineered the full Next.js + TypeScript PWA end to end: Ask Ayur AI assistant, catalog & symptom/brand filters, Zoom Label product modals, 3-step checkout with live MRP savings, 8-zone delivery selector, Quick Buy Express, push notifications, and WhatsApp order sync.',
       stack: [
         'Next.js',
         'TypeScript',
         'Tailwind CSS',
-        'Slot-Based Checkout UI',
-        'WhatsApp & UPI Flows',
+        'Ask Ayur AI (Multimodal)',
+        'Installable PWA & Push Alerts',
+        'WhatsApp & UPI Commerce',
         'Vercel'
       ],
       architecture: {
-        summary: 'Fast-browsing Next.js storefront combining catalog discovery with local neighborhood logistics options.',
+        summary: 'Installable Next.js PWA uniting multimodal AI discovery, rich product transparency, and hybrid hyperlocal + nationwide logistics.',
         steps: [
           {
-            label: '1. Catalog & Brand Filtering',
-            detail: 'Category tabs and brand filters let shoppers locate Ayurvedic and OTC items quickly on mobile.'
+            label: '1. Ask Ayur AI & Smart Discovery',
+            detail: 'Multimodal AI Pharmacist ("Speak, type, or scan a bottle") paired with 17 health categories, 12+ brands, symptom chips, and multi-criteria sorting.'
           },
           {
-            label: '2. Fulfillment Window Selection',
-            detail: 'Separates local Bhavnagar (364001) 4-slot same-day runs from 2-4 day All-India tracked parcels.'
+            label: '2. Transparent Product & Cart Experience',
+            detail: 'Zoom Label views, botanical compositions, dosage instructions, batch/expiry details, "Frequently Paired Together" add-ons, and a 3-step Cart -> Bill -> Address & Pay drawer.'
           },
           {
-            label: '3. Low-Friction Checkout',
-            detail: 'Supports both cart checkout with direct UPI details and quick WhatsApp list ordering for repeat household buyers.'
+            label: '3. Hybrid Logistics & Retention',
+            detail: '8 Bhavnagar delivery zones with 4 daily slots plus All-India DTDC/Speed Post prepaid UPI courier, 1-tap Quick Buy Express reorder, live order tracking, and WhatsApp cart sync.'
           }
         ]
       },
       challenges: [
-        'Making both local scheduled slots and nationwide courier options immediately understandable without confusing checkout steps.',
-        'Keeping catalog browsing responsive and thumb-friendly on small smartphone screens.'
+        'Making both 8-zone local Bhavnagar scheduled slots and All-India courier options effortless to understand on small mobile screens.',
+        'Delivering fast, trustworthy product transparency (ingredients, dosage, batch/expiry) without overwhelming first-time shoppers.'
       ],
       decisions: [
-        'Added a quick WhatsApp list ordering path alongside standard cart checkout because local customers frequently send handwritten or typed household lists.',
-        'Surfaced exact Bhavnagar slot timings clearly up front instead of hiding delivery schedules until final checkout.'
+        'Built Ask Ayur AI with voice, text, and bottle-photo inputs so everyday shoppers can find remedies naturally.',
+        'Paired standard 3-step UPI checkout with Quick Buy Express 1-tap reorder and direct WhatsApp list ordering for repeat household buyers.'
       ],
       limitations: [
-        'Live inventory sync and automated payment gateway webhooks are planned next for connecting to a physical store POS.',
-        'Next steps: real-time inventory backend, order tracking portal, and prescription upload verification.'
+        'Next steps: real-time physical store POS inventory sync, automated payment gateway webhooks, and expanded regional language support.'
       ],
       links: [
-        { label: 'Visit ayurswift.in ↗', href: 'https://ayurswift.in', primary: true },
+        { label: 'Visit ayurswift.in ↗', href: 'https://www.ayurswift.in', primary: true },
         { label: 'GitHub Repository ↗', href: 'https://github.com/rusheditz16-code/AyurSwift', primary: false }
       ]
     }
